@@ -8,8 +8,8 @@ Connected Service page displays information about users past logins with relying
 [MISSING PICTURE]
  
 # Prerequisites
-- Plugin has been [installed](User Profile Page Plugin) with initial [configuration](Configuration)
-- [Data Collection](Collecting Data) has been configured
+- Plugin has been [installed](Home) with initial [configuration](Configuration)
+- [Data Collection](Collecting-Data) has been configured
 
 # Configuration
 Connected services is configured in `userprofile.properties` - file. By default the feature is off and to turn it on you must edit following properties.
