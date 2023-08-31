@@ -1,7 +1,8 @@
 # Overview
 Activity Page displays list of your last logins.
 
-[MISSING PICTURE]
+![Näyttökuva 2023-8-31 kello 15 30 23](https://github.com/GEANT/shib-idp-profile/assets/14104901/0c3e37ca-c1ad-4610-a696-19743e9c18bf)
+
  
 # Prerequisites
 - Plugin has been [installed](Home) with initial [configuration](Configuration)
