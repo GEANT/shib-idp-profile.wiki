@@ -16,7 +16,7 @@ Plugin installation introduces a new interceptor flow `user-profile`. The `user-
   </property>
 </bean>
 ```
-Having the interceptor is only a prerequisite for actual data collection. See [Connected Services](Connected Services) and [Activity Page](Activity Page) on how to activate specific data collection. 
+Having the interceptor is only a prerequisite for actual data collection. See [Connected Services](Connected-Services) and [Activity Page](Activity-Page) on how to activate specific data collection. 
 
 # Data Storage
 Data storage options are in `userprofile.properties` - file. 
