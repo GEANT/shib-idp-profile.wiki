@@ -1,5 +1,5 @@
 # Minimal Configuration
-At the bare minimum the plugin shows (Personal Data - page)[Configuration#Personal-Data-attributes] for the user. For this you need to define the profile configuration for user to access the page.
+At the bare minimum the plugin shows (Personal Data - page)[Configuration#personal-data-attributes] for the user. For this you need to define the profile configuration for user to access the page.
 
 ## Profile Configuration
 `USERPROFILE.SSO` profile configuration has to be enabled by adding it to `shibboleth.UnverifiedRelyingParty` bean.
