@@ -40,5 +40,5 @@ Depending on deployment and use case, it does not always make sense to use pre-e
 # Personal Data
 Once configured, authenticated user is able to review "Personal Data" in endpoint `/idp/profile/userprofile`.
 
-[MISSING PICTURE]
     
+![Näyttökuva 2023-8-31 kello 14 38 57](https://github.com/GEANT/shib-idp-profile/assets/14104901/a0668e76-caa4-48f5-a428-f0e7e2a37092)
