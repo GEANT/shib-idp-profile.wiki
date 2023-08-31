@@ -5,7 +5,7 @@ Activity Page displays list of your last logins.
  
 # Prerequisites
 - Plugin has been [installed](Home) with initial [configuration](Configuration)
-- [Data Collection](Collecting_Data) has been configured
+- [Data Collection](Collecting-Data) has been configured
 
 # Configuration
 Activity Page is configured in `userprofile.properties` - file. By default the feature is off and to turn it on you must edit following properties. 
