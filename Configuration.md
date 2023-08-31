@@ -40,4 +40,5 @@ Depending on deployment and use case, it does not always make sense to use pre-e
 # Personal Data
 Once configured, authenticated user is able to review "Personal Data" in endpoint `/idp/profile/userprofile`.
 
-![Näyttökuva_2023-5-4_kello_9.30.28](uploads/d162780a0fbaf6f8337b68dc0bf0c26e/Näyttökuva_2023-5-4_kello_9.30.28.png)     
+[MISSING PICTURE]
+    
