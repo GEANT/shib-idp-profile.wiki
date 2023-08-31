@@ -17,7 +17,6 @@ Truststore needs to be created only once. Download and set the plugin truststore
 `$IDP_HOME/credentials/org.geant.shibboleth.plugin.userprofile/truststore.asc`
 
 ## Plugin
-_Note, binaries may not be the actual latest revision anymore._
 Download `shibboleth-idp-plugin-userprofile-0.8.0.tar.gz` and `shibboleth-idp-plugin-userprofile-0.8.0.tar.gz.asc` to your current folder.
 
 
