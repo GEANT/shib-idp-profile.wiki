@@ -4,7 +4,7 @@ Activity Page displays list of your last logins.
 [MISSING PICTURE]
  
 # Prerequisites
-- Plugin has been [installed](User Profile Page Plugin) with initial [configuration](Configuration)
+- Plugin has been [installed](Home) with initial [configuration](Configuration)
 - [Data Collection](Collecting Data) has been configured
 
 # Configuration
