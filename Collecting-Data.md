@@ -1,4 +1,4 @@
-[Connected Services](Connected Services) and [Activity Page](Activity Page) require collecting and storing data of the authentication sequences. 
+[Connected Services](Connected-Services) and [Activity Page](Activity-Page) require collecting and storing data of the authentication sequences. 
 
 # Collecting Data
 Plugin installation introduces a new interceptor flow `user-profile`. The `user-profile` flow is responsible of executing all collecting and storing actions and it has to be set as interceptor for each profile configuration data is collected from.
