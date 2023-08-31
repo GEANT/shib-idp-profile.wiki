@@ -8,7 +8,6 @@ Plugin offers four different optional profile pages to user
 - Personal Data - View to users attributes
 - Connected Services - Information of relying parties user has accessed
 - Activity Page - List of last login events
-- All Services - List of all relying parties. 
 
 # Plugin installation
 ## Trustore
