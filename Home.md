@@ -6,8 +6,8 @@ The Plugin is created as part of
 
 Plugin offers three different optional profile pages to user
 - Personal Data - View to users attributes
-- Connected Services - Information of relying parties user has accessed
-- Activity Page - List of last login events
+- [Connected Services](ConnectedServices) - Information of relying parties user has accessed
+- [Activity Page](ActivityPage) - List of last login events
 
 # Plugin installation
 ## Trustore
