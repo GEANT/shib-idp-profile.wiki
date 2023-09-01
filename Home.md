@@ -11,8 +11,7 @@ Plugin offers three different optional profile pages to user
 
 # Plugin installation
 ## Trustore
-Truststore needs to be created only once. Download and set the plugin truststore key as.
-[truststore.asc](https://github.com/GEANT/shib-idp-profile/files/12495054/keys.txt)
+Truststore needs to be created only once. Download [truststore.asc](https://github.com/GEANT/shib-idp-profile/files/12495054/keys.txt) and set the plugin truststore key as:
 
 `$IDP_HOME/credentials/org.geant.shibboleth.plugin.userprofile/truststore.asc`
 
