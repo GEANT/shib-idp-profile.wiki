@@ -12,17 +12,15 @@ Plugin offers three different optional profile pages to user
 # Plugin installation
 ## Trustore
 Truststore needs to be created only once. Download and set the plugin truststore key as.
-
+[truststore.asc](https://github.com/GEANT/shib-idp-profile/files/12495054/keys.txt)
 
 `$IDP_HOME/credentials/org.geant.shibboleth.plugin.userprofile/truststore.asc`
 
 ## Plugin
-Download `shibboleth-idp-plugin-userprofile-0.8.0.tar.gz` and `shibboleth-idp-plugin-userprofile-0.8.0.tar.gz.asc` to your current folder.
-
 
 The plugin can then be installed by running
 
-`$IDP_HOME/bin/plugin.sh -i shibboleth-idp-plugin-userprofile-0.8.0.tar.gz` 
+`$IDP_HOME/bin/plugin.sh -i https://github.com/GEANT/shib-idp-profile/releases/download/0.8.0-beta.1/shibboleth-idp-plugin-userprofile-0.8.0.tar.gz` 
 
 ### Plugin configuration files
 As a result of successful installation following views/configuration files appear.
