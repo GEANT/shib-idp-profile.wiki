@@ -39,7 +39,6 @@ The purpose of Personal Data page is to show what attributes of user are stored 
 
 Depending on deployment and use case, it does not always make sense to use pre-existing attributes. If new attributes are defined they do not need filter rules or protocol specific encoding information. Attributes that are shown are not filtered.
 
-# View
 Once configured, authenticated user is able to review "Personal Data" in endpoint `/idp/profile/userprofile`.
 
     
