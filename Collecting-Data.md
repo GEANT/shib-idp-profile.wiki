@@ -39,16 +39,15 @@ By defining a bean `userProfile.setEventsFunction` deployer may read and store c
             <![CDATA[
             result = "proceed";
             logger = Java.type("org.slf4j.LoggerFactory").getLogger("userProfile.setEventsFunction");
-            var UsernamePrincipal = Java.type("net.shibboleth.idp.authn.principal.UsernamePrincipal");
-            subjectContext = input.getSubcontext("net.shibboleth.idp.authn.context.SubjectContext");
-            var usernamePrincipal = new UsernamePrincipal(subjectContext.getPrincipalName());
+            var subjectContext = input.getSubcontext("net.shibboleth.idp.authn.context.SubjectContext");
             //1. Setting nonsense event
-            custom.setSingleEvent(usernamePrincipal, "MY_NONSENSE_TAG", "Nonsense");
-            logger.info("Oh my what nonsense");
+            custom.setSingleEvent(subjectContext.getPrincipalName(), "MY_NONSENSE_TAG", "Nonsense");
+            //2. Read the event
+            var event = custom.getSingleEvent(subjectContext.getPrincipalName(), "MY_NONSENSE_TAG");
+            logger.info("Oh my what nonse:'{}' at {}", event.value, event.time);
             result;
             ]]>
         </value>
     </constructor-arg>
 </bean>
 ```
-# TODO Data Storage interface
