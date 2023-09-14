@@ -1,5 +1,5 @@
 # Minimal Configuration
-The minimum configuration requires you to define the profile configuration for user to access the profile pages. By default only [Personal Data - page](Configuration#personal-data) is shown.
+The minimum configuration requires you to define the profile configuration for user to access the profile pages. Minimal configuration required by [Personal Data - page](Configuration#personal-data) does not require you to define yet storages or data collecting.
 
 ## Profile Configuration
 `USERPROFILE.SSO` profile configuration has to be enabled by adding it to `shibboleth.UnverifiedRelyingParty` bean.
