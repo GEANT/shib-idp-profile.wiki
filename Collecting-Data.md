@@ -28,7 +28,7 @@ Data storage options are in `userprofile.properties` - file.
 
 The default in-memory storage service can be used only for initial testing. A more permanent server-side [storage implementation](https://shibboleth.atlassian.net/wiki/spaces/IDP4/pages/1265631707/StorageConfiguration#Storage-Implementations) should be used in the long run.
 
-By default the data collected and again presented relies on uniqueness of authenticated users principal name in subject context. If your configuration is not able to guarantee the uniqueness a bean to resolve safely the username must be implemented and set to property `userProfile.UsernameLookupStrategy`. This approach can be used also in such proxy deployments that require you to store and present data by a locally resolved attribute that links the user to your local identity.
+By default the data collected and again presented relies on uniqueness of authenticated users principal name in subject context. If your configuration is not able to guarantee the uniqueness (better not assume anything) a bean to resolve safely the username must be implemented and set to property `userProfile.UsernameLookupStrategy`. This approach can be used also in such proxy deployments that require you to store and present data by a locally resolved attribute that links the user to your local identity.
 
 # Collecting custom data
 By defining a bean `userProfile.setEventsFunction` deployer may read and store custom events.
