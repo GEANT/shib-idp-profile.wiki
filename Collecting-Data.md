@@ -28,7 +28,7 @@ Data storage options are in `userprofile.properties` - file.
 
 The default in-memory storage service can be used only for initial testing. A more permanent server-side [storage implementation](https://shibboleth.atlassian.net/wiki/spaces/IDP4/pages/1265631707/StorageConfiguration#Storage-Implementations) should be used in the long run.
 
-By default the data collected and again presented relies is 'keyed' by users principal name in subject context. If you need to implement your own 'key' you may define a bean resolving it and set the bean to property `userProfile.UsernameLookupStrategy`. This can be used for instance to solve cases of users having multiple upstream identities that are linked in your 'proxy' to single local account and you want to collect all data from all upstream identities to single record.
+By default the data collected and again presented is 'keyed' by users principal name in subject context. If that is not acceptable in your configuration you may implement your own 'key' resolving by defining a bean for it and referencing that in property `userProfile.UsernameLookupStrategy`. This can be used for instance to solve cases of users having multiple upstream identities that are linked in your 'proxy' to single local account and you want to collect all data from all upstream identities to single record.
 
 # Collecting custom data
 By defining a bean `userProfile.setEventsFunction` deployer may read and store custom events.
