@@ -26,7 +26,6 @@ The configuration options for `USERPROFILE.SSO` are far less than with other SSO
 | ------ | ------ | ------ | ------ |
 |   defaultAuthenticationMethods     |     List\<Principal\>   |        |    Ordered list of Java Principals to be used to select appropriate login flow(s) to attempt.    |
 |   authenticationFlows     |     List\<String\>   |        |    List of allowed login flow(s) to attempt.    |
-|   postAuthenticationFlows     |   List\<String\>     |        |  Ordered list of profile interceptor flows to run after successful authentication    |
 |   forceAuthn     |   Boolean     |  false    |  Disallows use (or reuse) of authentication results and login flows that don't provide a real-time proof of user presence in the login process    |
 
 
