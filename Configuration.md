@@ -29,6 +29,7 @@ The configuration options for `USERPROFILE.SSO` are far less than with other SSO
 |   forceAuthn     |   Boolean     |  false    |  Disallows use (or reuse) of authentication results and login flows that don't provide a real-time proof of user presence in the login process    |
 
 # Personal Data
+![Näyttökuva 2023-8-31 kello 14 38 57](https://github.com/GEANT/shib-idp-profile/assets/14104901/a0668e76-caa4-48f5-a428-f0e7e2a37092)
 ## Personal Data attributes
 The purpose of Personal Data page is to show what attributes of user are stored to IdP. This may mean for instance a certain set of LDAP attributes. The attributes that are resolved and shown in the page are listed in `userprofile.properties` - file.
 
@@ -44,4 +45,4 @@ Attribute filtering is not applied to the list of attributes.
 Once configured, authenticated user is able to review "Personal Data" in endpoint `/idp/profile/userprofile`.
 
     
-![Näyttökuva 2023-8-31 kello 14 38 57](https://github.com/GEANT/shib-idp-profile/assets/14104901/a0668e76-caa4-48f5-a428-f0e7e2a37092)
+
