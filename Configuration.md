@@ -1,5 +1,5 @@
 # Minimal Configuration
-At the bare minimum the plugin shows [Personal Data - page](Configuration#personal-data) for the user. For this you need to define the profile configuration for user to access the page.
+The minimum configuration requires you to define the profile configuration for user to access the profile pages. By default only [Personal Data - page](Configuration#personal-data) is shown.
 
 ## Profile Configuration
 `USERPROFILE.SSO` profile configuration has to be enabled by adding it to `shibboleth.UnverifiedRelyingParty` bean.
@@ -21,7 +21,7 @@ At the bare minimum the plugin shows [Personal Data - page](Configuration#person
 ```
 
 #### Profile configuration options
-The configuration options for `USERPROFILE.SSO` are far less than with other SSO profiles as there is really no relying party involved.  
+The configuration options for `USERPROFILE.SSO` are far less than with other SSO profiles as there is really no relying party involved. What we have to do is to authenticate the user to grant access to correct data.  
 | Name | Type | Default | Description|
 | ------ | ------ | ------ | ------ |
 |   defaultAuthenticationMethods     |     List\<Principal\>   |        |    Ordered list of Java Principals to be used to select appropriate login flow(s) to attempt.    |
@@ -36,7 +36,7 @@ The purpose of Personal Data page is to show what attributes of user are stored 
 | ------ | ------ |
 | `userProfile.idpuserattributes` | Attributes that are presented to user as Personal Data. Comma separated list of attributes ids. |
 
-Depending on deployment and use case, it does not always make sense to use pre-existing attributes. If new attributes are defined they do not need filter rules or protocol specific encoding information. Attributes that are shown are not filtered.
+Attribute filtering is not applied to the list of attributes.
 
 Once configured, authenticated user is able to review "Personal Data" in endpoint `/idp/profile/userprofile`.
 
