@@ -28,14 +28,17 @@ The configuration options for `USERPROFILE.SSO` are far less than with other SSO
 |   authenticationFlows     |     List\<String\>   |        |    List of allowed login flow(s) to attempt.    |
 |   forceAuthn     |   Boolean     |  false    |  Disallows use (or reuse) of authentication results and login flows that don't provide a real-time proof of user presence in the login process    |
 
-
 # Personal Data
 ## Personal Data attributes
-The purpose of Personal Data page is to show what attributes of user are stored to IdP. This may mean for instance a certain set of LDAP attributes. The attributes that are resolved and shown in the page are listed in `userprofile.properties` - file. 
-| Property Name | Description |
-| ------ | ------ |
-| `userProfile.idpuserattributes` | Attributes that are presented to user as Personal Data. Comma separated list of attributes ids. |
+The purpose of Personal Data page is to show what attributes of user are stored to IdP. This may mean for instance a certain set of LDAP attributes. The attributes that are resolved and shown in the page are listed in `userprofile.properties` - file.
 
+Profile page shows logout option if such url is defined, like `/idp/profile/Logout`. 
+
+| Property Name | Default |Description |
+| ------ | ------ |------ |
+| `userProfile.idpuserattributes` |None| List (mandatory) of attributes that are presented to user as Personal Data. Comma separated list of attributes ids. |
+| `userProfile.logoutUrl` |None| Optional logout url|
+ 
 Attribute filtering is not applied to the list of attributes.
 
 Once configured, authenticated user is able to review "Personal Data" in endpoint `/idp/profile/userprofile`.
