@@ -41,7 +41,7 @@ The "stored" attributes may be a simple list of LDAP attributes or in the case o
 
 The properties file may be used to activate optional logout "button" to profile pages.
 
-Once configured, authenticated user is able to review "Personal Data" in endpoint `/idp/profile/userprofile`.
+Once all is configured, authenticated user is able to access endpoint `/idp/profile/userprofile`.
 
     
 
