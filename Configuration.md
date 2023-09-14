@@ -21,7 +21,7 @@ The minimum configuration requires you to define the profile configuration for u
 ```
 
 #### Profile configuration options
-The configuration options for `USERPROFILE.SSO` are far less than with other SSO profiles as there is really no relying party involved. What we have to do is to authenticate the user to grant access to correct data.  
+The configuration options for `USERPROFILE.SSO` are far less than with other SSO profiles as there is really no relying party involved. What we have to do is to authenticate (and control how that is done) the user to grant access to correct data.  
 | Name | Type | Default | Description|
 | ------ | ------ | ------ | ------ |
 |   defaultAuthenticationMethods     |     List\<Principal\>   |        |    Ordered list of Java Principals to be used to select appropriate login flow(s) to attempt.    |
