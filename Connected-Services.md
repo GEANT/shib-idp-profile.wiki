@@ -3,7 +3,7 @@ Connected Service page displays information about users past logins with relying
 
 - how many times user has authenticated to service,
 - what attributes were sent to the service last time and
-- active tokens generated for the service
+- active tokens generated for the service and possibility to revoke them.
 
 ![Näyttökuva 2023-8-31 kello 15 32 57](https://github.com/GEANT/shib-idp-profile/assets/14104901/39541365-f18d-4de1-8d8b-5a45ea9a4735)
 
