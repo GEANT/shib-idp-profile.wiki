@@ -36,7 +36,7 @@ The "stored" attributes may be a simple list of LDAP attributes or in the case o
 
 | Property Name | Default |Description |
 | ------ | ------ |------ |
-| `userProfile.idpuserattributes` |None| List (mandatory) of attributes that are presented to user as Personal Data. Comma separated list of attributes ids. |
+| `userProfile.idpuserattributes` |None| List (mandatory) of attributes that are presented to user as Personal Data. Comma separated list of attribute ids. |
 | `userProfile.logoutUrl` |None| Optional logout url, for instance `/idp/profile/Logout`|
 
 The properties file may be used to activate optional "Log Out" - button on profile pages.
