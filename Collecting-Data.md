@@ -47,7 +47,7 @@ By defining a bean `userProfile.setEventsFunction` deployer may read and store c
             custom.setSingleEvent(subjectContext.getPrincipalName(), "MY_NONSENSE_TAG", "Nonsense");
             //2. Read the event
             var event = custom.getSingleEvent(subjectContext.getPrincipalName(), "MY_NONSENSE_TAG");
-            logger.info("Oh my what nonse:'{}' at {}", event.value, event.time);
+            logger.info("Oh my what nonsense:'{}' at {}", event.value, event.time);
             result;
             ]]>
         </value>
