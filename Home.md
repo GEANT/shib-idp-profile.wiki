@@ -1,5 +1,5 @@
 # Overview
-The User Profile Page plugin is GÉANT-funded add-on for Shibboleth. The plugin supports Shibboleth IdP V4  from V4.2.0 and OIDC OP plugin V3 from V3.3.0.
+The User Profile Page plugin is GÉANT-funded add-on for Shibboleth. The plugin supports Shibboleth IdP V4 from V4.2.0 and OIDC OP plugin V3 from V3.3.0. Note that OIDC OP plugin is not required unless you activate OIDC/Auth2 features in plugin.
 
 The Plugin is created as part of
  [T2 - Trust and Identity Incubator activities](https://wiki.geant.org/pages/viewpage.action?pageId=351240339) where there goal of the plugin is described as "_A user profile page deployed as part of Shibboleth IdP and SimpleSAMLphp would enable end users to gain insight into where their personal data is used and when it was last released to various services, as far as the IdP is aware._" 
