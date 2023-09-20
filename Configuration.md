@@ -28,6 +28,11 @@ The configuration options for `USERPROFILE.SSO` are far less than with other SSO
 |   authenticationFlows     |     List\<String\>   |        |    List of allowed login flow(s) to attempt.    |
 |   forceAuthn     |   Boolean     |  false    |  Disallows use (or reuse) of authentication results and login flows that don't provide a real-time proof of user presence in the login process    |
 
+Some 3rd party authentication flows require relying party identifier value to exist.  For such cases you may set dummy value in `userprofile.properties` - file 
+
+| Property Name | Default |Description |
+| ------ | ------ |------ |
+|`userProfile.relyingPartyIdentifier`|None|Dummy relying party identifier to use during authentication phase.|
 # Personal Data
 The purpose of Personal Data page is to show what attributes of user are "stored" to IdP.
 ![Näyttökuva 2023-8-31 kello 14 38 57](https://github.com/GEANT/shib-idp-profile/assets/14104901/a0668e76-caa4-48f5-a428-f0e7e2a37092)
@@ -38,7 +43,6 @@ The "stored" attributes may be a simple list of LDAP attributes or in the case o
 | ------ | ------ |------ |
 | `userProfile.idpuserattributes` |None| List (mandatory) of attributes that are presented to user as Personal Data. Comma separated list of attribute ids. |
 | `userProfile.logoutUrl` |None| Optional logout url, for instance `/idp/profile/Logout`|
-|`userProfile.relyingPartyIdentifier`|None|Dummy relying party identifier to use during authentication phase. Some 3rd party authentication flows require the value to exist|
 
 The properties file may be used to activate optional "Log Out" - button on profile pages.
 
