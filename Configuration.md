@@ -38,6 +38,7 @@ The "stored" attributes may be a simple list of LDAP attributes or in the case o
 | ------ | ------ |------ |
 | `userProfile.idpuserattributes` |None| List (mandatory) of attributes that are presented to user as Personal Data. Comma separated list of attribute ids. |
 | `userProfile.logoutUrl` |None| Optional logout url, for instance `/idp/profile/Logout`|
+|`userProfile.relyingPartyIdentifier`|None|Dummy relying party identifier to use during authentication phase. Some 3rd party authentication flows require the value to exist|
 
 The properties file may be used to activate optional "Log Out" - button on profile pages.
 
