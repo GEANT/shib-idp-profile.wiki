@@ -5,7 +5,7 @@ The Plugin is created as part of
  [T2 - Trust and Identity Incubator activities](https://wiki.geant.org/pages/viewpage.action?pageId=351240339) where there goal of the plugin is described as "_A user profile page deployed as part of Shibboleth IdP and SimpleSAMLphp would enable end users to gain insight into where their personal data is used and when it was last released to various services, as far as the IdP is aware._" 
 
 Plugin offers three different optional profile pages to user
-- [Personal Data](Configuration) - View to users attributes
+- [Personal Data](Configuration#personal-data) - View to users attributes
 - [Connected Services](Connected-Services) - Information of relying parties user has accessed
 - [Activity Page](Activity-Page) - List of last login events
 
