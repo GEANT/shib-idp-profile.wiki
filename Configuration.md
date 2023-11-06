@@ -1,5 +1,5 @@
 # Flow Configuration
-The minimal configuration required to have the plugin running.
+The minimal configuration required to have the plugin running:
 
 <details>
   <summary>IdPv4</summary>
