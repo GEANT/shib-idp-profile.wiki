@@ -1,5 +1,8 @@
-# Minimal Configuration
-The minimum configuration requires you to define the profile configuration for user to access the profile pages. The minimal configuration required by [Personal Data - page](Configuration#personal-data) does not require you to define yet storages or data collecting.
+# Flow Configuration
+<details>
+  <summary>IdPv4</summary>
+
+The minimum configuration requires you to define the profile configuration for user to access the profile pages.
 
 ## Profile Configuration
 `USERPROFILE.SSO` profile configuration has to be enabled by adding it to `shibboleth.UnverifiedRelyingParty` bean.
@@ -33,6 +36,29 @@ Some 3rd party authentication flows require relying party identifier value to ex
 | Property Name | Default |Description |
 | ------ | ------ |------ |
 |`userProfile.relyingPartyIdentifier`|None|Dummy relying party identifier to use during authentication phase.|
+
+</details>
+
+<details>
+  <summary>IdPv5</summary>
+
+User Profile is a [administrative flow](https://shibboleth.atlassian.net/wiki/spaces/IDP4/pages/1265631720/AdministrativeConfiguration). The behaviour of this particular administrative flow is defined in `userprofile.properties` - file.
+
+#### Administrative flow options
+The default options will authentication the user accessing `/idp/profile/userprofile` with any available authentication flow supporting browsers.
+
+| Property Name | Default | Description|
+| ------ | ------ | ------ |
+|   userProfile.logging     |     UserProfile   |   Set a logging ID to use when auditing this profile.   |
+|   userProfile.accessPolicy|     None   |   Set an explicit access control policy name to apply.   |
+|   userProfile.forceAuthn  |     false   |   Set whether a fresh user presence proof should be required for this request.   |
+|   userProfile.authenticationFlows     |     None   |   Set the authentication flows to use as comma limited list.   |
+|   userProfile.defaultAuthenticationMethods     |     None   |   Set the default authentication methods to use, expressed as custom principals as comma limited list.   |
+|   userProfile.postAuthenticationFlows     |     None   |   Set the ordered collection of post-authentication interceptor flows to enable as comma limited list.   |
+|   userProfile.resolveAttributes     |     false   |  Set whether attributes should be resolved for access control policy.   |
+
+</details>
+
 # Personal Data
 The purpose of Personal Data page is to show what attributes of user are "stored" to IdP.
 ![Näyttökuva 2023-8-31 kello 14 38 57](https://github.com/GEANT/shib-idp-profile/assets/14104901/a0668e76-caa4-48f5-a428-f0e7e2a37092)
