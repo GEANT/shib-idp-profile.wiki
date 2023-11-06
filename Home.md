@@ -19,7 +19,18 @@ Truststore needs to be created only once. Download [truststore.asc](https://gith
 
 The plugin can then be installed by running
 
-`$IDP_HOME/bin/plugin.sh -i https://github.com/GEANT/shib-idp-profile/releases/download/0.8.0/shibboleth-idp-plugin-userprofile-0.8.0.tar.gz` 
+<details>
+  <summary>IdPv4</summary>
+
+`$IDP_HOME/bin/plugin.sh -i https://github.com/GEANT/shib-idp-profile/releases/download/0.8.0/shibboleth-idp-plugin-userprofile-0.8.0.tar.gz`
+ 
+</details>
+<details>
+  <summary>IdPv5</summary>
+
+`$IDP_HOME/bin/plugin.sh -i https://github.com/GEANT/shib-idp-profile/releases/download/0.9.0/shibboleth-idp-plugin-userprofile-0.9.0.tar.gz`
+ 
+</details>
 
 ### Plugin configuration files
 As a result of successful installation following views/configuration files appear.
