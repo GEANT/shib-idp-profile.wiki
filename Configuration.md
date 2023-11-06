@@ -44,10 +44,8 @@ Some 3rd party authentication flows require relying party identifier value to ex
 <details>
   <summary>IdPv5</summary>
 
-User Profile is a [administrative flow](https://shibboleth.atlassian.net/wiki/spaces/IDP4/pages/1265631720/AdministrativeConfiguration). The behaviour of this particular administrative flow is defined in `userprofile.properties` - file.
-
 #### Administrative flow options
-The default options will authenticate the user accessing `/idp/profile/userprofile` with any available authentication flow supporting browsers.
+User Profile is a [administrative flow](https://shibboleth.atlassian.net/wiki/spaces/IDP4/pages/1265631720/AdministrativeConfiguration). The behaviour of this particular administrative flow is defined in `userprofile.properties` - file. The default options will authenticate the user accessing `/idp/profile/userprofile` with any available authentication flow supporting browsers.
 
 | Property Name | Default | Description|
 | ------ | ------ | ------ |
