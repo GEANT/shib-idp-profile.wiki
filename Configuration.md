@@ -59,7 +59,7 @@ User Profile is a [administrative flow](https://shibboleth.atlassian.net/wiki/sp
 
 </details>
 
-Once minimal configuration is done, authenticated user is able to access endpoint `/idp/profile/userprofile`.
+Once minimal configuration is done, authenticated user is able to access endpoint `/idp/profile/userprofile` and Personal Data - page.
 
 # Personal Data
 The purpose of Personal Data page is to show what attributes of user are "stored" to IdP.
