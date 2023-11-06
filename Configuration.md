@@ -59,6 +59,8 @@ User Profile is a [administrative flow](https://shibboleth.atlassian.net/wiki/sp
 
 </details>
 
+Once minimal configuration is done, authenticated user is able to access endpoint /idp/profile/userprofile.
+
 # Personal Data
 The purpose of Personal Data page is to show what attributes of user are "stored" to IdP.
 ![Näyttökuva 2023-8-31 kello 14 38 57](https://github.com/GEANT/shib-idp-profile/assets/14104901/a0668e76-caa4-48f5-a428-f0e7e2a37092)
@@ -71,8 +73,6 @@ The "stored" attributes may be a simple list of LDAP attributes or in the case o
 | `userProfile.logoutUrl` |None| Optional logout url, for instance `/idp/profile/Logout`|
 
 The properties file may be used to activate optional "Log Out" - button on profile pages.
-
-Once all is configured, authenticated user is able to access endpoint `/idp/profile/userprofile`.
 
     
 
