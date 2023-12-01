@@ -65,7 +65,7 @@ Once minimal configuration is done, authenticated user is able to access endpoin
 The purpose of Personal Data page is to show what attributes of user are "stored" to IdP.
 ![Näyttökuva 2023-8-31 kello 14 38 57](https://github.com/GEANT/shib-idp-profile/assets/14104901/a0668e76-caa4-48f5-a428-f0e7e2a37092)
 ## Personal Data attributes
-The "stored" attributes may be a simple list of LDAP attributes or in the case of proxying IdP more complex set of upstream attributes combined with locally resolved ones. The attributes that are resolved and shown in the page for user are listed in `userprofile.properties` - file. Attribute filtering is not applied to the listed attributes.
+The attributes shown on the page are in many deployments a simple list of LDAP attributes in which case the configuration is pretty straightforward. If you are running a proxy the attributes shown may be a  complex set of upstream attributes combined with locally resolved ones and sometimes may need new attribute definitions. To solve this dilemma the attributes that are resolved and shown in the page for user must be separately listed in `userprofile.properties` - file. Attribute filtering is not applied to the listed attributes.
 
 | Property Name | Default |Description |
 | ------ | ------ |------ |
