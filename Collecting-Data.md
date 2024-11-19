@@ -25,6 +25,7 @@ Data storage options are in `userprofile.properties` - file.
 | `userProfile.StorageService` |shibboleth.StorageService| Storage service for User Profile | 
 | `userProfile.recordexExpiration` |P180D| Expiration duration for dormant user record |
 | `userProfile.UsernameLookupStrategy` |userProfile.UsernameLookupStrategy| Bean of type String\<ProfileRequestContext\> to look up username per the collected data is stored and read by. Default bean uses principal name of Subject context. |
+| `userProfile.RelyingPartyIdLookupStrategy` |userProfile.RelyingPartyIdLookupStrategy| Bean of type String\<ProfileRequestContext\> to look up relying part id used in collected data. Default bean uses actual relying party identifier. |
 
 The default in-memory storage service can be used only for initial testing. A more permanent server-side [storage implementation](https://shibboleth.atlassian.net/wiki/spaces/IDP4/pages/1265631707/StorageConfiguration#Storage-Implementations) should be used in the long run.
 
